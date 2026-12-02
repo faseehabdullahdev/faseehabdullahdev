@@ -182,9 +182,9 @@ _Excludes this profile repository. Signals are derived from default branches._
 
 <!-- commit-activity:start -->
 
-![Public commit activity over the last 12 weeks](assets/commit-activity.svg?v=73fc15fa)
+![Public commit activity over the last 12 weeks](assets/commit-activity.svg?v=52776e3f)
 
-_Public commits on default branches, 2026-09-13 through 2026-11-30 (8 commits; source: repository statistics)._
+_Public commits on default branches, 2026-09-13 through 2026-12-02 (8 commits; source: repository statistics)._
 
 <!-- commit-activity:end -->
 
