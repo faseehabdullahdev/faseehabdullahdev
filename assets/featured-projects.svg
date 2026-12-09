@@ -16,33 +16,33 @@
 <rect x="20" y="100" width="570" height="240" rx="16" fill="#111827" stroke="#1F2937"/>
 <rect x="20" y="100" width="570" height="3" rx="1.5" fill="url(#card-accent)"/>
 <text x="560" y="134" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">01</text>
-<text x="48" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">ghl-snapshot-validator</text>
-<text x="48" y="188" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="48" dy="0">A CLI that audits GoHighLevel sub-account configuration against a</tspan><tspan x="48" dy="18">canonical blueprint, detects drift across fields, pipelines, and</tspan><tspan x="48" dy="18">workflows, and can auto-fix missing resources.</tspan></text>
+<text x="48" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">mcp-lock</text>
+<text x="48" y="188" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="48" dy="0">Cryptographic schema-pinning reverse proxy for MCP Streamable HTTP servers</tspan><tspan x="48" dy="18">— blocks mid-session tool rug pulls and schema drift.</tspan></text>
 <line x1="48" y1="248" x2="562" y2="248" stroke="#1F2937"/>
-<text x="48" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Python · tests · CI · updated 2026-11-13</text>
-<text x="48" y="300" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: Complete GoHighLevel snapshot configuration validator CLI with multi-locati...</text>
+<text x="48" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Python · tests · CI · Docker · updated 2026-12-09</text>
+<text x="48" y="300" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: feat: initial v0.1.0 release of mcp-lock cryptographic schema-pinning proxy...</text>
 <rect x="610" y="100" width="570" height="240" rx="16" fill="#111827" stroke="#1F2937"/>
 <rect x="610" y="100" width="570" height="3" rx="1.5" fill="url(#card-accent)"/>
 <text x="1150" y="134" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">02</text>
-<text x="638" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">ghl-webhook-processor.</text>
-<text x="638" y="188" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="638" dy="0">An Express service that authenticates and normalizes GoHighLevel webhooks,</tspan><tspan x="638" dy="18">acknowledges fast, then forwards events with retries, a dead-letter queue,</tspan><tspan x="638" dy="18">and replay support.</tspan></text>
+<text x="638" y="154" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">ghl-snapshot-validator</text>
+<text x="638" y="188" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="638" dy="0">A CLI that audits GoHighLevel sub-account configuration against a</tspan><tspan x="638" dy="18">canonical blueprint, detects drift across fields, pipelines, and</tspan><tspan x="638" dy="18">workflows, and can auto-fix missing resources.</tspan></text>
 <line x1="638" y1="248" x2="1152" y2="248" stroke="#1F2937"/>
-<text x="638" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">JavaScript · tests · Docker · updated 2026-11-13</text>
-<text x="638" y="300" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: Complete GoHighLevel webhook processor with DLQ, replay API, and Docker (af...</text>
+<text x="638" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Python · tests · CI · updated 2026-11-13</text>
+<text x="638" y="300" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: Complete GoHighLevel snapshot configuration validator CLI with multi-locati...</text>
 <rect x="20" y="360" width="570" height="240" rx="16" fill="#111827" stroke="#1F2937"/>
 <rect x="20" y="360" width="570" height="3" rx="1.5" fill="url(#card-accent)"/>
 <text x="560" y="394" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">03</text>
-<text x="48" y="414" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">ghl-data-migration-tool</text>
-<text x="48" y="448" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="48" dy="0">A config-driven migration pipeline that maps legacy CSV exports, validates</tspan><tspan x="48" dy="18">contacts, opportunities, and notes, and loads them into GoHighLevel API v2</tspan><tspan x="48" dy="18">with row-level error reports.</tspan></text>
+<text x="48" y="414" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">ghl-webhook-processor.</text>
+<text x="48" y="448" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="48" dy="0">An Express service that authenticates and normalizes GoHighLevel webhooks,</tspan><tspan x="48" dy="18">acknowledges fast, then forwards events with retries, a dead-letter queue,</tspan><tspan x="48" dy="18">and replay support.</tspan></text>
 <line x1="48" y1="508" x2="562" y2="508" stroke="#1F2937"/>
-<text x="48" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Python · tests · Docker · updated 2026-11-13</text>
-<text x="48" y="560" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: feat: add Opportunities &amp; Notes migration, PII gitignore rules, and Docker...</text>
+<text x="48" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">JavaScript · tests · Docker · updated 2026-11-13</text>
+<text x="48" y="560" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: Complete GoHighLevel webhook processor with DLQ, replay API, and Docker (af...</text>
 <rect x="610" y="360" width="570" height="240" rx="16" fill="#111827" stroke="#1F2937"/>
 <rect x="610" y="360" width="570" height="3" rx="1.5" fill="url(#card-accent)"/>
 <text x="1150" y="394" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748B">04</text>
-<text x="638" y="414" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">ghl-lead-scoring-service</text>
-<text x="638" y="448" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="638" dy="0">A serverless, event-driven lead scoring engine with configurable rules,</tspan><tspan x="638" dy="18">inactivity decay, webhook idempotency, and speed-to-lead task creation.</tspan></text>
+<text x="638" y="414" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#F8FAFC">ghl-data-migration-tool</text>
+<text x="638" y="448" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBD5E1"><tspan x="638" dy="0">A config-driven migration pipeline that maps legacy CSV exports, validates</tspan><tspan x="638" dy="18">contacts, opportunities, and notes, and loads them into GoHighLevel API v2</tspan><tspan x="638" dy="18">with row-level error reports.</tspan></text>
 <line x1="638" y1="508" x2="1152" y2="508" stroke="#1F2937"/>
-<text x="638" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Python · tests · updated 2026-11-13</text>
-<text x="638" y="560" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: feat: add inactivity time-decay, webhook idempotency, and speed-to-lead tas...</text>
+<text x="638" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">Python · tests · Docker · updated 2026-11-13</text>
+<text x="638" y="560" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">Latest: feat: add Opportunities &amp; Notes migration, PII gitignore rules, and Docker...</text>
 </svg>

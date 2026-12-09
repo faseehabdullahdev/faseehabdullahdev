@@ -60,19 +60,19 @@ I optimize for systems that can be operated, not just demonstrated.
 
 <!-- featured-projects:start -->
 
-![Featured engineering projects: ghl-snapshot-validator, ghl-webhook-processor., ghl-data-migration-tool, ghl-lead-scoring-service](assets/featured-projects.svg?v=84155352)
+![Featured engineering projects: mcp-lock, ghl-snapshot-validator, ghl-webhook-processor., ghl-data-migration-tool](assets/featured-projects.svg?v=8ebf29ed)
 
-[ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator) · [ghl-webhook-processor.](https://github.com/faseehabdullahdev/ghl-webhook-processor.) · [ghl-data-migration-tool](https://github.com/faseehabdullahdev/ghl-data-migration-tool) · [ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service)
+[mcp-lock](https://github.com/faseehabdullahdev/mcp-lock) · [ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator) · [ghl-webhook-processor.](https://github.com/faseehabdullahdev/ghl-webhook-processor.) · [ghl-data-migration-tool](https://github.com/faseehabdullahdev/ghl-data-migration-tool)
 
 _Ranking: recency, stars/forks, description, tests, CI, Docker, releases, documentation, and repository size. Ties break by stars, then most recent push._
 
 <details>
 <summary>Project details</summary>
 
+- **[mcp-lock](https://github.com/faseehabdullahdev/mcp-lock)** — Cryptographic schema-pinning reverse proxy for MCP Streamable HTTP servers — blocks mid-session tool rug pulls and schema drift.
 - **[ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator)** — A CLI that audits GoHighLevel sub-account configuration against a canonical blueprint, detects drift across fields, pipelines, and workflows, and can auto-fix missing resources.
 - **[ghl-webhook-processor.](https://github.com/faseehabdullahdev/ghl-webhook-processor.)** — An Express service that authenticates and normalizes GoHighLevel webhooks, acknowledges fast, then forwards events with retries, a dead-letter queue, and replay support.
 - **[ghl-data-migration-tool](https://github.com/faseehabdullahdev/ghl-data-migration-tool)** — A config-driven migration pipeline that maps legacy CSV exports, validates contacts, opportunities, and notes, and loads them into GoHighLevel API v2 with row-level error reports.
-- **[ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service)** — A serverless, event-driven lead scoring engine with configurable rules, inactivity decay, webhook idempotency, and speed-to-lead task creation.
 
 </details>
 
@@ -85,6 +85,7 @@ _Ranking: recency, stars/forks, description, tests, CI, Docker, releases, docume
 
 | Repository | Focus | Stack | Updated |
 | :--- | :--- | :--- | :--- |
+| [ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service) | A serverless, event-driven lead scoring engine with configurable rules, inactivity decay, webhook idempotency, and speed-to-lead task creation. | Python | 2026-11-13 |
 | [leadflow-crm](https://github.com/faseehabdullahdev/leadflow-crm) | A FastAPI foundation for an AI-assisted CRM: API scaffolding for lead capture, qualification, and follow-up workflows. Early-stage. | Python | 2026-11-10 |
 | [pddg-cybersecurity](https://github.com/faseehabdullahdev/pddg-cybersecurity) | A TypeScript content and site build for Pinnacle Digital Defense Group, a cybersecurity services brand. | TypeScript | 2026-07-16 |
 | [Ai-checker](https://github.com/faseehabdullahdev/Ai-checker) | A static HTML/CSS/JavaScript portfolio site for Faseeh Digital's SEO, social media, and advertising services. | HTML | 2026-03-31 |
@@ -130,12 +131,12 @@ row is malformed, or a client's configuration silently changes.
 
 <!-- recent-activity:start -->
 
+- **2026-12-09** · [mcp-lock](https://github.com/faseehabdullahdev/mcp-lock) · feat: initial v0.1.0 release of mcp-lock cryptographic schema-pinning proxy ([`40ae171`](https://github.com/faseehabdullahdev/mcp-lock/commit/40ae17130863ec41b870b66d06fd094d41aeac57))
 - **2026-11-13** · [ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator) · Complete GoHighLevel snapshot configuration validator CLI with multi-location batch audit and auto-fix ([`0d3437f`](https://github.com/faseehabdullahdev/ghl-snapshot-validator/commit/0d3437fea73a6f74e566fe5d709c49df64d97e8d))
 - **2026-11-13** · [ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service) · feat: add inactivity time-decay, webhook idempotency, and speed-to-lead task creation ([`4263aaa`](https://github.com/faseehabdullahdev/ghl-lead-scoring-service/commit/4263aaabe4786719f9240ca9ba1e6b114c7349d4))
 - **2026-11-13** · [ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service) · Complete GoHighLevel serverless lead scoring microservice ([`3b41206`](https://github.com/faseehabdullahdev/ghl-lead-scoring-service/commit/3b412060d8289a8f310531d8a09df4ea0ce3d299))
 - **2026-11-13** · [ghl-webhook-processor.](https://github.com/faseehabdullahdev/ghl-webhook-processor.) · Complete GoHighLevel webhook processor with DLQ, replay API, and Docker ([`afe4be2`](https://github.com/faseehabdullahdev/ghl-webhook-processor./commit/afe4be20a610dfdd17c2de4fb31192529dff79c0))
 - **2026-11-13** · [ghl-data-migration-tool](https://github.com/faseehabdullahdev/ghl-data-migration-tool) · feat: add Opportunities & Notes migration, PII gitignore rules, and Docker support ([`af12149`](https://github.com/faseehabdullahdev/ghl-data-migration-tool/commit/af121497509199007f31b32be56a688d4ccb38f6))
-- **2026-11-13** · [ghl-webhook-processor.](https://github.com/faseehabdullahdev/ghl-webhook-processor.) · feat: add Dead-Letter Queue, admin replay API, failure alerts, bi-directional GHL sync, and Docker ([`363bcb3`](https://github.com/faseehabdullahdev/ghl-webhook-processor./commit/363bcb320d0b15b790e3b97753bcdbdb64384a9b))
 
 <!-- recent-activity:end -->
 
@@ -155,20 +156,20 @@ _No published releases across public repositories yet. Tagged releases will appe
 
 <!-- repository-signals:start -->
 
-![Repository signals: 8 public repositories; test suites detected in 4; CI workflows detected in 1; 0 repositories with published releases.](assets/repository-signals.svg?v=51ed9356)
+![Repository signals: 9 public repositories; test suites detected in 5; CI workflows detected in 2; 0 repositories with published releases.](assets/repository-signals.svg?v=dcf9f452)
 
 <details>
 <summary>Raw signal values</summary>
 
 | Signal | Value |
 | :--- | :--- |
-| Public repositories | **8** |
-| Primary languages | Python ×4 · HTML ×2 · JavaScript ×1 · TypeScript ×1 |
-| Top 3 languages by bytes | Python 66% · JavaScript 16% · TypeScript 11% |
-| Test suites detected | **4** of 8 |
-| CI workflows detected | **1** of 8 |
+| Public repositories | **9** |
+| Primary languages | Python ×5 · HTML ×2 · JavaScript ×1 · TypeScript ×1 |
+| Top 3 languages by bytes | Python 77% · JavaScript 11% · TypeScript 8% |
+| Test suites detected | **5** of 9 |
+| CI workflows detected | **2** of 9 |
 | Repositories with releases | **0** |
-| Latest public commit | **2026-11-13** |
+| Latest public commit | **2026-12-09** |
 
 _Excludes this profile repository. Signals are derived from default branches._
 
@@ -182,9 +183,9 @@ _Excludes this profile repository. Signals are derived from default branches._
 
 <!-- commit-activity:start -->
 
-![Public commit activity over the last 12 weeks](assets/commit-activity.svg?v=78db56b3)
+![Public commit activity over the last 12 weeks](assets/commit-activity.svg?v=c310dae6)
 
-_Public commits on default branches, 2026-09-20 through 2026-12-08 (8 commits; source: repository statistics)._
+_Public commits on default branches, 2026-09-20 through 2026-12-09 (9 commits; source: repository statistics)._
 
 <!-- commit-activity:end -->
 
