@@ -60,19 +60,19 @@ I optimize for systems that can be operated, not just demonstrated.
 
 <!-- featured-projects:start -->
 
-![Featured engineering projects: mcp-cage, mcp-lock, mcp-auth, ghl-snapshot-validator](assets/featured-projects.svg?v=d856e6e2)
+![Featured engineering projects: mcp-lock, mcp-cage, webhook-drift-guard, callgate-ai](assets/featured-projects.svg?v=c3b9754b)
 
-[mcp-cage](https://github.com/faseehabdullahdev/mcp-cage) · [mcp-lock](https://github.com/faseehabdullahdev/mcp-lock) · [mcp-auth](https://github.com/faseehabdullahdev/mcp-auth) · [ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator)
+[mcp-lock](https://github.com/faseehabdullahdev/mcp-lock) · [mcp-cage](https://github.com/faseehabdullahdev/mcp-cage) · [webhook-drift-guard](https://github.com/faseehabdullahdev/webhook-drift-guard) · [callgate-ai](https://github.com/faseehabdullahdev/callgate-ai)
 
 _Ranking: recency, stars/forks, description, tests, CI, Docker, releases, documentation, and repository size. Ties break by stars, then most recent push._
 
 <details>
 <summary>Project details</summary>
 
-- **[mcp-cage](https://github.com/faseehabdullahdev/mcp-cage)** — Hardened MCP stdio container sandbox and anti-SSRF/DNS-rebinding egress firewall in Python and Docker.
 - **[mcp-lock](https://github.com/faseehabdullahdev/mcp-lock)** — Cryptographic schema-pinning reverse proxy for MCP Streamable HTTP servers — blocks mid-session tool rug pulls and schema drift.
-- **[mcp-auth](https://github.com/faseehabdullahdev/mcp-auth)** — No repository description provided.
-- **[ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator)** — A CLI that audits GoHighLevel sub-account configuration against a canonical blueprint, detects drift across fields, pipelines, and workflows, and can auto-fix missing resources.
+- **[mcp-cage](https://github.com/faseehabdullahdev/mcp-cage)** — Hardened Streamable HTTP gateway, ephemeral Docker sandbox (internal: true, cap\_drop=ALL, read\_only), and anti-SSRF / anti-DNS-rebinding egress proxy for untrusted Model Context Protocol (MCP) servers.
+- **[webhook-drift-guard](https://github.com/faseehabdullahdev/webhook-drift-guard)** — Open-source webhook schema drift detector, dead-pipeline heartbeat monitor, and payload guard proxy for AI agents. Catches breaking JSON changes (&lt;5ms) and silent webhooks before they poison downstream workflows
+- **[callgate-ai](https://github.com/faseehabdullahdev/callgate-ai)** — Deterministic TCPA, DNC & local-timezone compliance middleware + PII scrubber for AI voice & SMS agents. Millisecond pre-call gates (quiet hours, DNC, frequency caps), fail-closed, immutable audit log. FastAPI sidecar...
 
 </details>
 
@@ -85,6 +85,8 @@ _Ranking: recency, stars/forks, description, tests, CI, Docker, releases, docume
 
 | Repository | Focus | Stack | Updated |
 | :--- | :--- | :--- | :--- |
+| [mcp-auth](https://github.com/faseehabdullahdev/mcp-auth) | Per-call capability broker, least-privilege argument policy engine, and instant RFC 7009 token revocation kill-switch for MCP (Model Context Protoc... | Python | 2026-12-26 |
+| [ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator) | A CLI that audits GoHighLevel sub-account configuration against a canonical blueprint, detects drift across fields, pipelines, and workflows, and c... | Python | 2026-11-13 |
 | [ghl-webhook-processor.](https://github.com/faseehabdullahdev/ghl-webhook-processor.) | An Express service that authenticates and normalizes GoHighLevel webhooks, acknowledges fast, then forwards events with retries, a dead-letter queu... | JavaScript | 2026-11-13 |
 | [ghl-data-migration-tool](https://github.com/faseehabdullahdev/ghl-data-migration-tool) | A config-driven migration pipeline that maps legacy CSV exports, validates contacts, opportunities, and notes, and loads them into GoHighLevel API... | Python | 2026-11-13 |
 | [ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service) | A serverless, event-driven lead scoring engine with configurable rules, inactivity decay, webhook idempotency, and speed-to-lead task creation. | Python | 2026-11-13 |
@@ -133,12 +135,12 @@ row is malformed, or a client's configuration silently changes.
 
 <!-- recent-activity:start -->
 
+- **2026-12-26** · [mcp-lock](https://github.com/faseehabdullahdev/mcp-lock) · docs: redesign README with hero assets, badges, and contributor guide ([`0b36af4`](https://github.com/faseehabdullahdev/mcp-lock/commit/0b36af47a0e75e2e3b22187bf628b1d37bc5e9b9))
+- **2026-12-26** · [mcp-cage](https://github.com/faseehabdullahdev/mcp-cage) · docs: upgrade README to launch standard with SVG branding and contributing guide ([`794bd61`](https://github.com/faseehabdullahdev/mcp-cage/commit/794bd616c2200a79b5a33be87e884de53dc80030))
+- **2026-12-26** · [webhook-drift-guard](https://github.com/faseehabdullahdev/webhook-drift-guard) · feat: initial release of webhook-drift-guard v0.1.0 ([`690e8cb`](https://github.com/faseehabdullahdev/webhook-drift-guard/commit/690e8cb0bc0cf34760331501082c7a5df0e2ed6b))
+- **2026-12-26** · [callgate-ai](https://github.com/faseehabdullahdev/callgate-ai) · feat: callgate-ai v0.1.0 - deterministic TCPA/DNC/PII compliance middleware ([`dda62cb`](https://github.com/faseehabdullahdev/callgate-ai/commit/dda62cb94f21ce6f7d2686527b6792293ce46f43))
+- **2026-12-26** · [callgate-ai](https://github.com/faseehabdullahdev/callgate-ai) · Initial commit ([`5df1a30`](https://github.com/faseehabdullahdev/callgate-ai/commit/5df1a30b2c30e3c937038e933d8b669f1df49fd9))
 - **2026-12-26** · [mcp-auth](https://github.com/faseehabdullahdev/mcp-auth) · feat: initial release of mcp-auth capability broker and RFC 7009 kill-switch ([`9e4a5ad`](https://github.com/faseehabdullahdev/mcp-auth/commit/9e4a5ad399334b7cd402213da39e599566639c90))
-- **2026-12-17** · [mcp-cage](https://github.com/faseehabdullahdev/mcp-cage) · feat: initial v0.1.0 release of mcp-cage ([`c70f5f2`](https://github.com/faseehabdullahdev/mcp-cage/commit/c70f5f23f3710ad68d0306a4cf582abaecfbbe9d))
-- **2026-12-09** · [mcp-lock](https://github.com/faseehabdullahdev/mcp-lock) · feat: initial v0.1.0 release of mcp-lock cryptographic schema-pinning proxy ([`40ae171`](https://github.com/faseehabdullahdev/mcp-lock/commit/40ae17130863ec41b870b66d06fd094d41aeac57))
-- **2026-11-13** · [ghl-snapshot-validator](https://github.com/faseehabdullahdev/ghl-snapshot-validator) · Complete GoHighLevel snapshot configuration validator CLI with multi-location batch audit and auto-fix ([`0d3437f`](https://github.com/faseehabdullahdev/ghl-snapshot-validator/commit/0d3437fea73a6f74e566fe5d709c49df64d97e8d))
-- **2026-11-13** · [ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service) · feat: add inactivity time-decay, webhook idempotency, and speed-to-lead task creation ([`4263aaa`](https://github.com/faseehabdullahdev/ghl-lead-scoring-service/commit/4263aaabe4786719f9240ca9ba1e6b114c7349d4))
-- **2026-11-13** · [ghl-lead-scoring-service](https://github.com/faseehabdullahdev/ghl-lead-scoring-service) · Complete GoHighLevel serverless lead scoring microservice ([`3b41206`](https://github.com/faseehabdullahdev/ghl-lead-scoring-service/commit/3b412060d8289a8f310531d8a09df4ea0ce3d299))
 
 <!-- recent-activity:end -->
 
@@ -158,18 +160,18 @@ _No published releases across public repositories yet. Tagged releases will appe
 
 <!-- repository-signals:start -->
 
-![Repository signals: 11 public repositories; test suites detected in 7; CI workflows detected in 4; 0 repositories with published releases.](assets/repository-signals.svg?v=6809dba1)
+![Repository signals: 13 public repositories; test suites detected in 9; CI workflows detected in 6; 0 repositories with published releases.](assets/repository-signals.svg?v=e23c9121)
 
 <details>
 <summary>Raw signal values</summary>
 
 | Signal | Value |
 | :--- | :--- |
-| Public repositories | **11** |
-| Primary languages | Python ×7 · HTML ×2 · JavaScript ×1 · TypeScript ×1 |
-| Top 3 languages by bytes | Python 86% · JavaScript 6% · TypeScript 4% |
-| Test suites detected | **7** of 11 |
-| CI workflows detected | **4** of 11 |
+| Public repositories | **13** |
+| Primary languages | Python ×9 · HTML ×2 · JavaScript ×1 · TypeScript ×1 |
+| Top 3 languages by bytes | Python 89% · JavaScript 5% · TypeScript 3% |
+| Test suites detected | **9** of 13 |
+| CI workflows detected | **6** of 13 |
 | Repositories with releases | **0** |
 | Latest public commit | **2026-12-26** |
 
@@ -185,9 +187,9 @@ _Excludes this profile repository. Signals are derived from default branches._
 
 <!-- commit-activity:start -->
 
-![Public commit activity over the last 12 weeks](assets/commit-activity.svg?v=517e785e)
+![Public commit activity over the last 12 weeks](assets/commit-activity.svg?v=1a52c1f0)
 
-_Public commits on default branches, 2026-10-04 through 2026-12-26 (11 commits; source: repository statistics)._
+_Public commits on default branches, 2026-10-11 through 2026-12-27 (16 commits; source: repository statistics)._
 
 <!-- commit-activity:end -->
 
